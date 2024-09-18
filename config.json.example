@@ -1,0 +1,11 @@
+{
+    "ws_calls": ["findPerson", "getPerson"],
+    "api_integrations": [],
+    "server_ip": "your-aeos-server",
+    "server_port": "8590",
+    "update_interval": "1",
+    "api_servers": {},
+    "tenant_id": "your-azure-tenant-id",
+    "client_id": "your-azure-client-id",
+    "client_secret": "your-azure-client-secret"
+}
